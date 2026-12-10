@@ -15,7 +15,7 @@ Hi there 👋 I'm Yaroslav.
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)][discord]
 
 [linkedin]: https://www.linkedin.com/in/yaroslav-mitiuk-5a674a177/
-[telegram]: https://t.me/yaraqqq
+[telegram]: https://t.me/yara_ymv
 [discord]: https://discord.com/users/169198503136854016
 
 ### 🚀 Recent Pet Projects:
