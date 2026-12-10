@@ -45,7 +45,7 @@ Hi there 👋 I'm Yaroslav.
 [<img title="Gulp" align="left" alt="Gulp" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gulp/gulp-plain.svg"/>][gulp]
 [<img title="Cursor" align="left" alt="Cursor" width="32px" src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/cursor.png"/>][cursor]
 [<img title="IntelliJ IDEA" align="left" alt="IntelliJ IDEA" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg"/>][intellij]
-[<img title="Claude Code" align="left" alt="Claude Code" width="32px" src="https://api.iconify.design/simple-icons:claude.svg?color=%23D97757" />][claude]
+[<img title="Claude Code" align="left" alt="Claude Code" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" />][claude]
 
 [vue]: https://vuejs.org/
 [nuxt]: https://nuxt.com/
